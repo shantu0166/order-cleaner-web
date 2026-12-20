@@ -1,8 +1,10 @@
 # Order Cleaner (Web App)
 
+**Demo video:** [Watch the 30-second demo]((https://youtu.be/HqzMcXfShT8))
+
 Paste messy customer messages, click one button, and get a clean order spreadsheet.
 
-**Live demo:** https://order-cleaner-web-vgq2zdtcf235wjazhhaqbr.streamlit.app/ (access code available on request)
+**Live demo:** https://order-cleaner-web-vgq2zdtcf235wjazhhaqbr.streamlit.app/ 
 
 ## What it does
 
